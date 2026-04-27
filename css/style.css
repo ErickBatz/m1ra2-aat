@@ -1,0 +1,19 @@
+.tamaño-imagen{
+    width: 400px;
+}
+.bordes{
+    border: 3px solid black;
+    border-radius: 15px;
+}
+.fondo-gris{
+    color: white;
+    background: #887d7d;
+}
+.pie-de-pagina{
+    text-align: center;
+    background: #cc2121;
+    color: white;
+    padding: 15px;
+    margin-top: 80px;
+
+}
