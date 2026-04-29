@@ -7,7 +7,9 @@
 <img src="https://intecap.edu.gt/wp-content/uploads/2021/06/logo-intecap.png" width="300">
 
 ## tecnologias utilizadas en el proyecto
-|tecnologias||descripcion|
-|-----------||-----------|
-|HTML5||haciendo uso de sus etiquetas cemanticas que ayudan a dar estructura al contenido que agregamos para que los navegadores puedan interpretarla|
-|CSS bootstrap||bootstrap es un framework con clases ya predeterminadas que nosotros podemos utilizar y modificar a nuestro antojo con css|
+
+| tecnologias | descripcion |
+|-----------|-----------|
+| HTML5 | haciendo uso de sus etiquetas cemanticas que ayudan a dar estructura al contenido que agregamos para que los navegadores puedan interpretarla |
+| CSS bootstrap | bootstrap es un framework con clases ya predeterminadas que nosotros podemos utilizar y modificar a nuestro antojo con css |
+
